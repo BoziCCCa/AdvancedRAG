@@ -1,0 +1,7 @@
+technique,crag,index,n_samples,faithfulness,answer_relevancy,context_precision,context_recall
+naive,True,flat,23,0.7514,0.8954,0.8623,0.587
+naive,False,flat,23,0.7957,0.7493,0.6209,0.8261
+ragfusion,True,flat,23,0.7547,0.8951,0.8116,0.5217
+ragfusion,False,flat,23,0.6703,0.7552,0.609,0.8043
+hyde,True,flat,23,0.8414,0.9368,0.8889,0.6087
+hyde,False,flat,23,0.8594,0.8768,0.8097,0.8043
